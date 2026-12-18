@@ -53,7 +53,7 @@ I'm passionate about programming, problem-solving, software development, and exp
 
 ### 🤝 Connect With Me
 
-- GitHub: https://github.com/Radhika-Gharge
+- GitHub: https://github.com/ghargeradhika8-source
 - LinkedIn: www.linkedin.com/in/radhika-gharge-39bb39357.
 
 ---
